@@ -1,0 +1,41 @@
+{
+  "file": "data/test/test.csv",
+  "sha256": "7d393ab0ed4d9818f4fb227506e8b9d4a7694f5bc31fe45a33cd913da5976397",
+  "rows": 148,
+  "labels": {
+    "positive": 49,
+    "quality_problem": 40,
+    "wrong_item": 35,
+    "delivery_problem": 24
+  },
+  "languages": {
+    "kz": 63,
+    "ru": 60,
+    "mix": 25
+  },
+  "label_x_language": {
+    "delivery_problem|kz": 10,
+    "delivery_problem|mix": 5,
+    "delivery_problem|ru": 9,
+    "positive|kz": 24,
+    "positive|mix": 6,
+    "positive|ru": 19,
+    "quality_problem|kz": 16,
+    "quality_problem|mix": 8,
+    "quality_problem|ru": 16,
+    "wrong_item|kz": 13,
+    "wrong_item|mix": 6,
+    "wrong_item|ru": 16
+  },
+  "platforms": {
+    "Kaspi.kz": 91,
+    "Sulpak.kz": 23,
+    "Technodom.kz": 22,
+    "Halyk Market": 12
+  },
+  "platform_groups": {
+    "kaspi": 91,
+    "non_kaspi": 57
+  },
+  "frozen_at": "2026-12-18T13:30:00.744512+00:00"
+}

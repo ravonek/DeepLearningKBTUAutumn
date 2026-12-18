@@ -1,0 +1,11 @@
+# Single source of truth for the label map. Order = label_id.
+# The owner may add a 5th class (e.g. "other") BEFORE the test set is frozen.
+labels:
+  - positive
+  - quality_problem
+  - delivery_problem
+  - wrong_item
+languages:
+  - ru
+  - kz
+  - mix

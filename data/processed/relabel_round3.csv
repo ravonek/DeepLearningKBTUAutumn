@@ -1,0 +1,91 @@
+id,old_label,new_label,rule,reason
+wb_13370,ambiguous,delivery_problem,A,packaging crumpled and torn on receipt + missing pieces
+wb_22911,ambiguous,delivery_problem,A,arrived leaked; no cause stated
+wb_7037,ambiguous,quality_problem,A,leaked; reviewer calls it a defect (брак)
+wb_9153,ambiguous,delivery_problem,A,arrived broken and leaked (main complaint)
+ksd_kas018476kas,quality_problem,delivery_problem,A,glass arrived broken; no cause stated
+ksd_kas025317kas,quality_problem,delivery_problem,A,canopy arrived torn; affects use; no cause stated
+wb_12002,quality_problem,delivery_problem,A,hammer arrived broken; no cause stated
+wb_12226,quality_problem,delivery_problem,A,base dented on receipt; no cause stated
+wb_13428,quality_problem,delivery_problem,A,puzzle cracked on receipt; no cause stated
+wb_14937,quality_problem,delivery_problem,A,wheel bent with dents and scratches on receipt; no cause stated
+wb_20729,quality_problem,delivery_problem,A,bottle broken on receipt
+wb_26850,quality_problem,delivery_problem,A,honey leaked inside box on receipt; cause unclear
+wb_7222,quality_problem,delivery_problem,A,arrived broken
+wb_7913,quality_problem,delivery_problem,A,serum arrived leaked
+wb_8794,quality_problem,delivery_problem,A,perfume bottle arrived broken and empty
+ksd_kas000931kas,quality_problem,positive,B,"bent metal, reviewer says overall good (accepted small flaw)"
+ksd_kas001076kas,quality_problem,positive,B,praise + 'тек' small cosmetic flaw
+ksd_kas021343kas,quality_problem,positive,B,praise + small dented corner ('кішкене')
+wb_10424,quality_problem,positive,B,praise + small dent/scratch 'не критично'
+wb_19960,ambiguous,delivery_problem,A,headphones damaged; reviewer blames packaging
+wb_27045,quality_problem,delivery_problem,A,two bottles arrived broken
+ksd_kas008703kas,ambiguous,delivery_problem,A,package arrived torn + contents incomplete
+ksd_kas018575kas,quality_problem,delivery_problem,A,part found broken; no cause stated
+ksd_kas000648kas,delivery_problem,positive,B,praise + minor delay (<= 3 days or unspecified) mentioned without complaint
+ksd_kas000950kas,delivery_problem,positive,B,praise + minor delay (<= 3 days or unspecified) mentioned without complaint
+ksd_kas000981kas,delivery_problem,positive,B,praise + minor delay (<= 3 days or unspecified) mentioned without complaint
+ksd_kas001268kas,delivery_problem,positive,B,praise + minor delay (<= 3 days or unspecified) mentioned without complaint
+ksd_kas002540kas,delivery_problem,positive,B,praise + minor delay (<= 3 days or unspecified) mentioned without complaint
+ksd_kas002803kas,delivery_problem,positive,B,praise + minor delay (<= 3 days or unspecified) mentioned without complaint
+ksd_kas003805kas,delivery_problem,positive,B,praise + minor delay (<= 3 days or unspecified) mentioned without complaint
+ksd_kas003966kas,delivery_problem,positive,B,praise + minor delay (<= 3 days or unspecified) mentioned without complaint
+ksd_kas004382kas,delivery_problem,positive,B,praise + minor delay (<= 3 days or unspecified) mentioned without complaint
+ksd_kas004388kas,delivery_problem,positive,B,praise + minor delay (<= 3 days or unspecified) mentioned without complaint
+ksd_kas006323kas,delivery_problem,positive,B,praise + minor delay (<= 3 days or unspecified) mentioned without complaint
+ksd_kas006940kas,delivery_problem,positive,B,praise + minor delay (<= 3 days or unspecified) mentioned without complaint
+ksd_kas007472kas,delivery_problem,positive,B,praise + minor delay (<= 3 days or unspecified) mentioned without complaint
+ksd_kas007882kas,delivery_problem,positive,B,praise + minor delay (<= 3 days or unspecified) mentioned without complaint
+ksd_kas008869kas,delivery_problem,positive,B,praise + minor delay (<= 3 days or unspecified) mentioned without complaint
+ksd_kas009154kas,delivery_problem,positive,B,praise + minor delay (<= 3 days or unspecified) mentioned without complaint
+ksd_kas009278kas,delivery_problem,positive,B,praise + minor delay (<= 3 days or unspecified) mentioned without complaint
+ksd_kas009459kas,delivery_problem,positive,B,praise + minor delay (<= 3 days or unspecified) mentioned without complaint
+ksd_kas009689kas,delivery_problem,positive,B,praise + minor delay (<= 3 days or unspecified) mentioned without complaint
+ksd_kas010406kas,delivery_problem,positive,B,praise + minor delay (<= 3 days or unspecified) mentioned without complaint
+ksd_kas010458kas,delivery_problem,positive,B,praise + minor delay (<= 3 days or unspecified) mentioned without complaint
+ksd_kas010849kas,delivery_problem,positive,B,praise + minor delay (<= 3 days or unspecified) mentioned without complaint
+ksd_kas011020kas,delivery_problem,positive,B,praise + minor delay (<= 3 days or unspecified) mentioned without complaint
+ksd_kas011758kas,delivery_problem,positive,B,praise + minor delay (<= 3 days or unspecified) mentioned without complaint
+ksd_kas012827kas,delivery_problem,positive,B,praise + minor delay (<= 3 days or unspecified) mentioned without complaint
+ksd_kas013069kas,delivery_problem,positive,B,praise + minor delay (<= 3 days or unspecified) mentioned without complaint
+ksd_kas013227kas,delivery_problem,positive,B,praise + minor delay (<= 3 days or unspecified) mentioned without complaint
+ksd_kas013663kas,delivery_problem,positive,B,praise + minor delay (<= 3 days or unspecified) mentioned without complaint
+ksd_kas013835kas,delivery_problem,positive,B,praise + minor delay (<= 3 days or unspecified) mentioned without complaint
+ksd_kas013933kas,delivery_problem,positive,B,praise + minor delay (<= 3 days or unspecified) mentioned without complaint
+ksd_kas014172kas,delivery_problem,positive,B,praise + minor delay (<= 3 days or unspecified) mentioned without complaint
+ksd_kas014762kas,delivery_problem,positive,B,praise + minor delay (<= 3 days or unspecified) mentioned without complaint
+ksd_kas015920kas,delivery_problem,positive,B,praise + minor delay (<= 3 days or unspecified) mentioned without complaint
+ksd_kas016905kas,delivery_problem,positive,B,praise + minor delay (<= 3 days or unspecified) mentioned without complaint
+ksd_kas017398kas,delivery_problem,positive,B,praise + minor delay (<= 3 days or unspecified) mentioned without complaint
+ksd_kas018338kas,delivery_problem,positive,B,praise + minor delay (<= 3 days or unspecified) mentioned without complaint
+ksd_kas020461kas,delivery_problem,positive,B,praise + minor delay (<= 3 days or unspecified) mentioned without complaint
+ksd_kas021074kas,delivery_problem,positive,B,praise + minor delay (<= 3 days or unspecified) mentioned without complaint
+ksd_kas021508kas,delivery_problem,positive,B,praise + minor delay (<= 3 days or unspecified) mentioned without complaint
+ksd_kas023516kas,delivery_problem,positive,B,praise + minor delay (<= 3 days or unspecified) mentioned without complaint
+ksd_kas024146kas,delivery_problem,positive,B,praise + minor delay (<= 3 days or unspecified) mentioned without complaint
+ksd_kas025080kas,delivery_problem,positive,B,praise + minor delay (<= 3 days or unspecified) mentioned without complaint
+ksd_kas025251kas,delivery_problem,positive,B,praise + minor delay (<= 3 days or unspecified) mentioned without complaint
+ksd_kas026508kas,delivery_problem,positive,B,praise + minor delay (<= 3 days or unspecified) mentioned without complaint
+ksd_kas026966kas,delivery_problem,positive,B,praise + minor delay (<= 3 days or unspecified) mentioned without complaint
+ksd_kas027329kas,delivery_problem,positive,B,praise + minor delay (<= 3 days or unspecified) mentioned without complaint
+ksd_kas027475kas,delivery_problem,positive,B,praise + minor delay (<= 3 days or unspecified) mentioned without complaint
+ksd_kas015849kas,delivery_problem,positive,B,praise + minor delay (<= 3 days or unspecified) mentioned without complaint
+ksd_kas001818kas,delivery_problem,positive,B,praise + small damage minimized ('кішкене')
+ksd_kas014106kas,delivery_problem,positive,B,praise + small smell remark and 2-day delay accepted
+ksd_kas024022kas,delivery_problem,positive,B,praise + packaging remark (plastic bag) only
+wb_17121,delivery_problem,positive,B,"product praised; crumpled packaging, product intact"
+wb_17151,delivery_problem,positive,B,"crumpled packaging accepted ('не смотря ни на что выкупила, спасибо')"
+wb_24224,delivery_problem,positive,B,"set praised; crumpled box, accepted"
+ksd_kas015014kas,quality_problem,positive,B,"praise + size 'кішкене' smaller remark, minor"
+wb_10512,quality_problem,positive,B,praise + small cosmetic paint flaw
+wb_25128,quality_problem,positive,B,praise + 'небольшой дефект' on one band
+wb_4487,quality_problem,positive,B,"thin sleeves remark, 'в целом понравилась'"
+ksd_kas014865kas,ambiguous,rejected,C,no opinion yet (not assembled)
+ksd_fli001562fli,positive,rejected,C,"no opinion yet ('not used yet, sure it will be good')"
+ksd_kas002632kas,delivery_problem,positive,B,praise + delay mentioned without complaint
+ksd_kas003975kas,delivery_problem,positive,B,praise + delay mentioned without complaint
+ksd_kas008294kas,delivery_problem,positive,B,"worth the price + 1 day late, all intact"
+ksd_kas014749kas,delivery_problem,positive,B,praise + delay mentioned without complaint
+ksd_kas004530kas,delivery_problem,positive,B,quality praised + delay mentioned without complaint
+ksd_kas002778kas,delivery_problem,positive,B,quality praised + 'сәл кешігіп' (slightly late)
+ksd_kas007594kas,delivery_problem,positive,B,"pros listed + 3-day delay, pickup convenient"

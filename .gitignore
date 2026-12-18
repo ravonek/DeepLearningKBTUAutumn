@@ -1,0 +1,40 @@
+# Assignment brief from the instructor: not redistributed
+docs/assignment.pdf
+
+# Raw downloads and private material (never committed)
+data/raw/
+*.private.*
+
+# Python / environments
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Model weights and checkpoints (shared via external link instead)
+checkpoints/
+*.pt
+*.bin
+*.safetensors
+
+# Secrets
+.env
+*.token
+
+# OS
+.DS_Store
+data/test_draft.csv
+
+# Processed review texts may contain first names from the public sources; they are rebuilt
+# from the pinned sources by `python scripts/prepare_data.py --download --pool --apply --split`.
+# Only the AI labels (ids + labels, no text) are committed.
+data/processed/*.csv
+!data/processed/labels.csv
+
+# Owner's test-set helpers: quote possible personal data or the pre-normalization original
+results/audits/test_pii.csv
+data/test_before_normalize.csv
+!data/processed/relabel_round3.csv
+data/test_normalized.csv

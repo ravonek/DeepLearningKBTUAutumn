@@ -1,0 +1,21 @@
+model_type: transformer
+model_name: distilbert-base-multilingual-cased
+# Exact commit hash is resolved and saved to environment.json at training time.
+model_revision: 45c032ab32cc946ad88a166f7cb282f58c753c2e  # pinned Hub commit (resolved 2026-12-18)
+candidate_models:
+  - distilbert-base-multilingual-cased
+  - xlm-roberta-base
+preprocessing:
+  max_len: 128
+training:
+  optimizer: adamw
+  lr: 0.00002
+  weight_decay: 0.01
+  batch_size: 16
+  max_epochs: 5
+  patience: 2
+  grad_clip: 1.0
+  warmup_ratio: 0.1
+  class_weights: false
+  fp16: true            # used only on CUDA
+  checkpoint_dir: null

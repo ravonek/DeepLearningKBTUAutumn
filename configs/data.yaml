@@ -1,0 +1,59 @@
+# Paths and data-preparation settings. All paths are relative to the repo root.
+paths:
+  raw_dir: data/raw
+  pool: data/raw/pool.csv
+  ai_labels: data/processed/labels.csv
+  labeled: data/processed/labeled.csv
+  train: data/processed/train.csv
+  validation: data/processed/validation.csv
+  label_audit: data/processed/label_audit.csv
+  test: data/test/test.csv
+  test_manifest: data/test/test_manifest.json
+  test_template: data/templates/test_template.csv
+  audit_dir: results/audits
+  results_dir: results
+  runs_dir: results/runs
+  experiments_csv: results/experiments.csv
+
+sources:
+  wildberries:
+    url: https://huggingface.co/datasets/Hplss/wb-review-dataset/resolve/main/filtered.csv
+    revision: c207a9df3e78b0fbf22ece02dcafdd84481165b1
+    local_file: data/raw/wb_filtered.csv
+  kazsandra:
+    # Gated on Hugging Face: the owner must log in and accept the terms first.
+    repo_id: issai/kazsandra
+    revision: a39e47875861b4f3bdf697b5fb768a1fdd95869a
+    local_dir: data/raw/kazsandra
+
+split:
+  val_fraction: 0.15
+  seed: 42
+
+audit:
+  near_dup_threshold: 90   # rapidfuzz ratio (0-100)
+  min_test_rows: 100
+
+# Keywords only decide which pool rows are SHOWN for labeling. They never assign labels.
+mining_keywords:
+  delivery_problem:
+    ru: [достав, курьер, пвз, пункт выдачи, помят, порван, разбит, вскрыт, задерж, опозда, шли долго, ехал, привез, транспорт]
+    kz: [жеткіз, курьер, кешік, сынып келді, қорап, қаптама, жыртыл]
+  wrong_item:
+    ru: [не тот, не та, не то, не ту, не того, другой, другая, другое, другого, другую, прислали, вместо, не хватает, некомплект, нет в комплекте, пересорт, перепутал, не соответству]
+    kz: [басқа, жіберді, жетіспейді, толық емес, сәйкес емес, өлшемі емес, түсі емес]
+  quality_problem:
+    ru: [брак, сломал, слома, не работа, порвал, треснул, облез, развалил, некачеств, ужасн, отвалил]
+    kz: [сапасыз, сынды, жұмыс істемейді, бұзылды, жарамсыз, нашар]
+
+# Round 2 (after round 1 showed too few delivery / wrong_item rows, esp. Kazakh):
+# narrower phrases, used ONLY to choose which extra rows to show for labeling.
+round2_keywords:
+  kz: [кешігіп, кешікті, кешіктір, уақытында келмеді, жеткізбеді, әкелмеді, жыртылып келді,
+       сынып келді, майысып келді, мыжылып, ашылған, жеткізу нашар,
+       басқа түс, басқа зат, жетіспейді, толық емес, салмаған, салынбаған, бөлшектері жоқ,
+       жиынтығы толық, жоқ болып шықты]
+  ru_delivery: [опозда, задерж, перенос, так и не привез, не доставил, курьер, разбит, помят, порван, вскрыт]
+  ru_wrong: [не тот, "не та ", вместо, не хватает, нет в комплекте, некомплект, пересорт, другой цвет,
+             другого цвета, другой размер, другую модель]
+  ru_per_group: 150

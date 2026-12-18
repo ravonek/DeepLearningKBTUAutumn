@@ -1,0 +1,14 @@
+# Fixed in advance. Never change seeds or settings after seeing results.
+experiments:
+  EXP01: {model: lstm,        seed: 42,  max_len: 128, purpose: baseline}
+  EXP02: {model: lstm,        seed: 123, max_len: 128, purpose: baseline}
+  EXP03: {model: lstm,        seed: 777, max_len: 128, purpose: baseline}
+  EXP04: {model: transformer, seed: 42,  max_len: 128, purpose: main comparison}
+  EXP05: {model: transformer, seed: 123, max_len: 128, purpose: main comparison}
+  EXP06: {model: transformer, seed: 777, max_len: 128, purpose: main comparison}
+  EXP07: {model: transformer, seed: 42,  max_len: 64,  purpose: "tested choice: sequence length"}
+  EXP08: {model: transformer, seed: 42,  max_len: 256, purpose: "tested choice: sequence length"}
+main_comparison:
+  baseline: [EXP01, EXP02, EXP03]
+  transformer: [EXP04, EXP05, EXP06]
+seq_len_study: [EXP07, EXP04, EXP08]

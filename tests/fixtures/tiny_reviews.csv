@@ -1,0 +1,25 @@
+id,text,language,label,label_id,source,source_id,author_id,suggested_label,verified_label,verification_status,group_id
+fx_00,"Отличный товар, всё понравилось",ru,positive,0,synthetic_fixture,,,positive,,ai_labeled,g00
+fx_01,"Очень доволен покупкой, рекомендую",ru,positive,0,synthetic_fixture,,,positive,,ai_labeled,g01
+fx_02,"Хорошее качество, спасибо продавцу",ru,positive,0,synthetic_fixture,,,positive,,ai_labeled,g02
+fx_03,"Өте жақсы тауар, ұнады",kz,positive,0,synthetic_fixture,,,positive,,ai_labeled,g03
+fx_04,"Сапасы керемет, рахмет",kz,positive,0,synthetic_fixture,,,positive,,ai_labeled,g04
+fx_05,"Маған қатты ұнады, кеңес беремін",kz,positive,0,synthetic_fixture,,,positive,,ai_labeled,g05
+fx_06,"Сломался через неделю, брак",ru,quality_problem,1,synthetic_fixture,,,quality_problem,,ai_labeled,g06
+fx_07,"Плохое качество, шов разошёлся",ru,quality_problem,1,synthetic_fixture,,,quality_problem,,ai_labeled,g07
+fx_08,"Не работает зарядка, ужас",ru,quality_problem,1,synthetic_fixture,,,quality_problem,,ai_labeled,g08
+fx_09,"Сапасы нашар, тез сынды",kz,quality_problem,1,synthetic_fixture,,,quality_problem,,ai_labeled,g09
+fx_10,"Жұмыс істемейді, ұнамады",kz,quality_problem,1,synthetic_fixture,,,quality_problem,,ai_labeled,g10
+fx_11,"Иісі жаман, сапасыз",kz,quality_problem,1,synthetic_fixture,,,quality_problem,,ai_labeled,g11
+fx_12,Доставка опоздала на неделю,ru,delivery_problem,2,synthetic_fixture,,,delivery_problem,,ai_labeled,g12
+fx_13,Коробка пришла мятая и порванная,ru,delivery_problem,2,synthetic_fixture,,,delivery_problem,,ai_labeled,g13
+fx_14,Курьер так и не привёз заказ,ru,delivery_problem,2,synthetic_fixture,,,delivery_problem,,ai_labeled,g14
+fx_15,Жеткізу кешігіп келді,kz,delivery_problem,2,synthetic_fixture,,,delivery_problem,,ai_labeled,g15
+fx_16,Қорабы жыртылып келді,kz,delivery_problem,2,synthetic_fixture,,,delivery_problem,,ai_labeled,g16
+fx_17,Курьер уақытында әкелмеді,kz,delivery_problem,2,synthetic_fixture,,,delivery_problem,,ai_labeled,g17
+fx_18,Прислали не тот цвет,ru,wrong_item,3,synthetic_fixture,,,wrong_item,,ai_labeled,g18
+fx_19,Вместо трёх штук пришло две,ru,wrong_item,3,synthetic_fixture,,,wrong_item,,ai_labeled,g19
+fx_20,Не хватает деталей в наборе,ru,wrong_item,3,synthetic_fixture,,,wrong_item,,ai_labeled,g20
+fx_21,Басқа түсін жіберді,kz,wrong_item,3,synthetic_fixture,,,wrong_item,,ai_labeled,g21
+fx_22,Бөлшектері жетіспейді,kz,wrong_item,3,synthetic_fixture,,,wrong_item,,ai_labeled,g22
+fx_23,"Тапсырыс бергенім емес, басқа зат келді",kz,wrong_item,3,synthetic_fixture,,,wrong_item,,ai_labeled,g23
