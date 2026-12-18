@@ -1,0 +1,6 @@
+outcome,kz,mix,ru,all
+both right,35,10,23,68
+only BiLSTM right,6,3,5,14
+only Transformer right,1,4,14,19
+both wrong,21,8,18,47
+all,63,25,60,148

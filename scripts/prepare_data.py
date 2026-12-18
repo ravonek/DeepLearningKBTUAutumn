@@ -4,7 +4,7 @@ Steps (run in order):
   python scripts/prepare_data.py --download   # fetch sources into data/raw/ (gitignored)
   python scripts/prepare_data.py --pool       # normalize all sources -> data/raw/pool.csv
   python scripts/prepare_data.py --select     # choose rows to SHOW for labeling -> data/raw/to_label.csv
-  python scripts/prepare_data.py --apply      # merge data/processed/ai_labels.csv -> labeled.csv + label_audit.csv
+  python scripts/prepare_data.py --apply      # merge data/processed/labels.csv -> labeled.csv + label_audit.csv
   python scripts/prepare_data.py --split      # grouped, stratified split -> train.csv / validation.csv
 
 Star ratings are used ONLY in --select to decide which reviews to show (low ratings more
@@ -202,9 +202,9 @@ def select_round2(seed=42):
 
 
 def apply_labels():
-    """Merge ai_labels.csv into the pool -> data/processed/labeled.csv (train/val schema).
+    """Merge labels.csv into the pool -> data/processed/labeled.csv (train/val schema).
 
-    ai_labels.csv columns: id, suggested_label, verification_status, language, note.
+    labels.csv columns: id, suggested_label, verification_status, language, note.
     suggested_label holds the AI's class; `label` is filled only for usable rows.
     """
     labels = load_labels()

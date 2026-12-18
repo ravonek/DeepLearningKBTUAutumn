@@ -1,0 +1,35 @@
+model_type: lstm
+model_name: bilstm
+preprocessing:
+  lowercase: true
+  keep_emoji: true
+  max_len: 128
+vocab:
+  max_size: 30000
+  min_freq: 2
+model:
+  embedding_dim: 128
+  hidden_dim: 128
+  num_layers: 1
+  dropout: 0.3
+training:
+  optimizer: adam
+  lr: 0.001
+  weight_decay: 0.0
+  batch_size: 32
+  max_epochs: 15
+  patience: 3
+  grad_clip: 1.0
+  warmup_ratio: 0.0
+  class_weights: false
+  fp16: false
+  checkpoint_dir: null
+exp_id: EXP03
+seed: 777
+max_len: 128
+labels:
+- positive
+- quality_problem
+- delivery_problem
+- wrong_item
+purpose: baseline

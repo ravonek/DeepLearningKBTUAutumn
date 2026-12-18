@@ -1,0 +1,54 @@
+{
+  "labeled_rows": 2890,
+  "status_counts": {
+    "ai_labeled": 2749,
+    "ambiguous": 103,
+    "rejected": 38
+  },
+  "near_duplicates_dropped": 4,
+  "train_rows": 2353,
+  "validation_rows": 392,
+  "train_label_x_language": {
+    "delivery_problem|kz": 42,
+    "delivery_problem|mix": 1,
+    "delivery_problem|ru": 160,
+    "positive|kz": 622,
+    "positive|mix": 3,
+    "positive|ru": 241,
+    "quality_problem|kz": 535,
+    "quality_problem|mix": 3,
+    "quality_problem|ru": 510,
+    "wrong_item|kz": 36,
+    "wrong_item|mix": 2,
+    "wrong_item|ru": 198
+  },
+  "validation_label_x_language": {
+    "delivery_problem|kz": 10,
+    "delivery_problem|ru": 24,
+    "positive|kz": 102,
+    "positive|mix": 1,
+    "positive|ru": 41,
+    "quality_problem|kz": 96,
+    "quality_problem|mix": 1,
+    "quality_problem|ru": 78,
+    "wrong_item|kz": 4,
+    "wrong_item|mix": 1,
+    "wrong_item|ru": 34
+  },
+  "source_counts": {
+    "kazsandra_kaspi": 1394,
+    "wildberries": 1286,
+    "kazsandra_flip": 65
+  },
+  "train_median_words": {
+    "kz": 10.0,
+    "mix": 11.0,
+    "ru": 32.0
+  },
+  "shortfall_to_150_train": {
+    "delivery_problem|kz": 108,
+    "wrong_item|kz": 114
+  },
+  "train_sha256": "0b4892fe421dd8ee7eca057bbfcbd73150cc233674087eff202ae0f95cfb4a34",
+  "validation_sha256": "f07d392f0f8f77354377c6ece383cbeda360b68f6510ef7608d8e9d11a1a3b39"
+}

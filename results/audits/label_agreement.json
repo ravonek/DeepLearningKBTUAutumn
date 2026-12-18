@@ -1,0 +1,37 @@
+{
+  "status": "COMPLETE",
+  "n_labeled": 150,
+  "n_total": 150,
+  "agreement": 0.96,
+  "cohen_kappa": 0.9396,
+  "confusion_owner_x_ai": {
+    "delivery_problem": {
+      "ambiguous_or_rejected": 0,
+      "delivery_problem": 14,
+      "positive": 0,
+      "quality_problem": 0,
+      "wrong_item": 0
+    },
+    "positive": {
+      "ambiguous_or_rejected": 0,
+      "delivery_problem": 0,
+      "positive": 51,
+      "quality_problem": 1,
+      "wrong_item": 1
+    },
+    "quality_problem": {
+      "ambiguous_or_rejected": 1,
+      "delivery_problem": 0,
+      "positive": 0,
+      "quality_problem": 64,
+      "wrong_item": 2
+    },
+    "wrong_item": {
+      "ambiguous_or_rejected": 0,
+      "delivery_problem": 0,
+      "positive": 0,
+      "quality_problem": 1,
+      "wrong_item": 15
+    }
+  }
+}

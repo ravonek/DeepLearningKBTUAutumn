@@ -1,0 +1,411 @@
+{
+  "overall": {
+    "n": 148,
+    "accuracy": 0.5878378378378378,
+    "macro_precision": 0.5826744254915897,
+    "macro_recall": 0.5207908163265307,
+    "macro_f1": 0.5064536173341015,
+    "weighted_f1": 0.5575104447283786,
+    "per_class": {
+      "positive": {
+        "precision": 0.7321428571428571,
+        "recall": 0.8367346938775511,
+        "f1": 0.780952380952381,
+        "support": 49
+      },
+      "quality_problem": {
+        "precision": 0.44776119402985076,
+        "recall": 0.75,
+        "f1": 0.5607476635514018,
+        "support": 40
+      },
+      "delivery_problem": {
+        "precision": 0.42857142857142855,
+        "recall": 0.125,
+        "f1": 0.1935483870967742,
+        "support": 24
+      },
+      "wrong_item": {
+        "precision": 0.7222222222222222,
+        "recall": 0.37142857142857144,
+        "f1": 0.49056603773584906,
+        "support": 35
+      }
+    },
+    "confusion_matrix": [
+      [
+        41,
+        6,
+        0,
+        2
+      ],
+      [
+        6,
+        30,
+        3,
+        1
+      ],
+      [
+        4,
+        15,
+        3,
+        2
+      ],
+      [
+        5,
+        16,
+        1,
+        13
+      ]
+    ],
+    "class_order": [
+      "positive",
+      "quality_problem",
+      "delivery_problem",
+      "wrong_item"
+    ],
+    "zero_division": 0
+  },
+  "by_language": {
+    "kz": {
+      "n": 63,
+      "accuracy": 0.5714285714285714,
+      "macro_precision": 0.29270833333333335,
+      "macro_recall": 0.44791666666666663,
+      "macro_f1": 0.34953703703703703,
+      "weighted_f1": 0.4585537918871252,
+      "per_class": {
+        "positive": {
+          "precision": 0.7333333333333333,
+          "recall": 0.9166666666666666,
+          "f1": 0.8148148148148148,
+          "support": 24
+        },
+        "quality_problem": {
+          "precision": 0.4375,
+          "recall": 0.875,
+          "f1": 0.5833333333333334,
+          "support": 16
+        },
+        "delivery_problem": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 10
+        },
+        "wrong_item": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 13
+        }
+      },
+      "confusion_matrix": [
+        [
+          22,
+          2,
+          0,
+          0
+        ],
+        [
+          2,
+          14,
+          0,
+          0
+        ],
+        [
+          3,
+          7,
+          0,
+          0
+        ],
+        [
+          3,
+          9,
+          1,
+          0
+        ]
+      ],
+      "class_order": [
+        "positive",
+        "quality_problem",
+        "delivery_problem",
+        "wrong_item"
+      ],
+      "zero_division": 0
+    },
+    "mix": {
+      "n": 25,
+      "accuracy": 0.56,
+      "macro_precision": 0.46130952380952384,
+      "macro_recall": 0.5375,
+      "macro_f1": 0.47564935064935066,
+      "weighted_f1": 0.4802597402597402,
+      "per_class": {
+        "positive": {
+          "precision": 0.75,
+          "recall": 1.0,
+          "f1": 0.8571428571428571,
+          "support": 6
+        },
+        "quality_problem": {
+          "precision": 0.42857142857142855,
+          "recall": 0.75,
+          "f1": 0.5454545454545454,
+          "support": 8
+        },
+        "delivery_problem": {
+          "precision": 0.6666666666666666,
+          "recall": 0.4,
+          "f1": 0.5,
+          "support": 5
+        },
+        "wrong_item": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 6
+        }
+      },
+      "confusion_matrix": [
+        [
+          6,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          6,
+          1,
+          0
+        ],
+        [
+          0,
+          3,
+          2,
+          0
+        ],
+        [
+          1,
+          5,
+          0,
+          0
+        ]
+      ],
+      "class_order": [
+        "positive",
+        "quality_problem",
+        "delivery_problem",
+        "wrong_item"
+      ],
+      "zero_division": 0
+    },
+    "ru": {
+      "n": 60,
+      "accuracy": 0.6166666666666667,
+      "macro_precision": 0.5634920634920635,
+      "macro_recall": 0.5582054093567251,
+      "macro_f1": 0.5436539480657128,
+      "weighted_f1": 0.5955882352941176,
+      "per_class": {
+        "positive": {
+          "precision": 0.7222222222222222,
+          "recall": 0.6842105263157895,
+          "f1": 0.7027027027027027,
+          "support": 19
+        },
+        "quality_problem": {
+          "precision": 0.47619047619047616,
+          "recall": 0.625,
+          "f1": 0.5405405405405406,
+          "support": 16
+        },
+        "delivery_problem": {
+          "precision": 0.3333333333333333,
+          "recall": 0.1111111111111111,
+          "f1": 0.16666666666666666,
+          "support": 9
+        },
+        "wrong_item": {
+          "precision": 0.7222222222222222,
+          "recall": 0.8125,
+          "f1": 0.7647058823529411,
+          "support": 16
+        }
+      },
+      "confusion_matrix": [
+        [
+          13,
+          4,
+          0,
+          2
+        ],
+        [
+          3,
+          10,
+          2,
+          1
+        ],
+        [
+          1,
+          5,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          0,
+          13
+        ]
+      ],
+      "class_order": [
+        "positive",
+        "quality_problem",
+        "delivery_problem",
+        "wrong_item"
+      ],
+      "zero_division": 0
+    }
+  },
+  "by_platform": {
+    "kaspi": {
+      "n": 91,
+      "accuracy": 0.5164835164835165,
+      "macro_precision": 0.5781875357347056,
+      "macro_recall": 0.5563777620229233,
+      "macro_f1": 0.4732772614491778,
+      "weighted_f1": 0.45969374584371003,
+      "per_class": {
+        "positive": {
+          "precision": 0.5454545454545454,
+          "recall": 0.9230769230769231,
+          "f1": 0.6857142857142857,
+          "support": 13
+        },
+        "quality_problem": {
+          "precision": 0.4339622641509434,
+          "recall": 0.8846153846153846,
+          "f1": 0.5822784810126582,
+          "support": 26
+        },
+        "delivery_problem": {
+          "precision": 0.5,
+          "recall": 0.09523809523809523,
+          "f1": 0.16,
+          "support": 21
+        },
+        "wrong_item": {
+          "precision": 0.8333333333333334,
+          "recall": 0.3225806451612903,
+          "f1": 0.46511627906976744,
+          "support": 31
+        }
+      },
+      "confusion_matrix": [
+        [
+          12,
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          23,
+          1,
+          0
+        ],
+        [
+          4,
+          13,
+          2,
+          2
+        ],
+        [
+          4,
+          16,
+          1,
+          10
+        ]
+      ],
+      "class_order": [
+        "positive",
+        "quality_problem",
+        "delivery_problem",
+        "wrong_item"
+      ],
+      "zero_division": 0
+    },
+    "non_kaspi": {
+      "n": 57,
+      "accuracy": 0.7017543859649122,
+      "macro_precision": 0.5465686274509804,
+      "macro_recall": 0.5972222222222222,
+      "macro_f1": 0.5654761904761905,
+      "weighted_f1": 0.7057644110275689,
+      "per_class": {
+        "positive": {
+          "precision": 0.8529411764705882,
+          "recall": 0.8055555555555556,
+          "f1": 0.8285714285714286,
+          "support": 36
+        },
+        "quality_problem": {
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1": 0.5,
+          "support": 14
+        },
+        "delivery_problem": {
+          "precision": 0.3333333333333333,
+          "recall": 0.3333333333333333,
+          "f1": 0.3333333333333333,
+          "support": 3
+        },
+        "wrong_item": {
+          "precision": 0.5,
+          "recall": 0.75,
+          "f1": 0.6,
+          "support": 4
+        }
+      },
+      "confusion_matrix": [
+        [
+          29,
+          5,
+          0,
+          2
+        ],
+        [
+          4,
+          7,
+          2,
+          1
+        ],
+        [
+          0,
+          2,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          3
+        ]
+      ],
+      "class_order": [
+        "positive",
+        "quality_problem",
+        "delivery_problem",
+        "wrong_item"
+      ],
+      "zero_division": 0
+    }
+  },
+  "run": "EXP04",
+  "split": "test",
+  "predictions": "results/predictions/EXP04.csv"
+}

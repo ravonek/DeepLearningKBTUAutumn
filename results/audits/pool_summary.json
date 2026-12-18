@@ -1,0 +1,12 @@
+{
+  "rows_before_dedup": 57537,
+  "pool_rows": 56286,
+  "source_x_language": {
+    "kazsandra_flip|kz": 1698,
+    "kazsandra_flip|ru": 127,
+    "kazsandra_kaspi|kz": 26937,
+    "kazsandra_kaspi|mix": 33,
+    "kazsandra_kaspi|ru": 243,
+    "wildberries|ru": 27248
+  }
+}

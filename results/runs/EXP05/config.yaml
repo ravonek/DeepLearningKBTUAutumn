@@ -1,0 +1,30 @@
+model_type: transformer
+model_name: distilbert-base-multilingual-cased
+model_revision: 45c032ab32cc946ad88a166f7cb282f58c753c2e
+candidate_models:
+- distilbert-base-multilingual-cased
+- xlm-roberta-base
+preprocessing:
+  max_len: 128
+  padding: max_length
+training:
+  optimizer: adamw
+  lr: 2.0e-05
+  weight_decay: 0.01
+  batch_size: 16
+  max_epochs: 5
+  patience: 2
+  grad_clip: 1.0
+  warmup_ratio: 0.1
+  class_weights: false
+  fp16: true
+  checkpoint_dir: null
+exp_id: EXP05
+seed: 123
+max_len: 128
+labels:
+- positive
+- quality_problem
+- delivery_problem
+- wrong_item
+purpose: main comparison

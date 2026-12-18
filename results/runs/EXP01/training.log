@@ -1,0 +1,12 @@
+[2026-12-18T21:10:46+00:00] EXP01 lstm seed=42 max_len=128 device=mps params=912132 trainable=912132 n_train=2353 n_val=392
+[2026-12-18T21:10:56+00:00] epoch 1: train_loss=1.0746 val_loss=0.9005 val_acc=0.6658 val_macro_f1=0.3786
+[2026-12-18T21:11:05+00:00] epoch 2: train_loss=0.7674 val_loss=0.8077 val_acc=0.6531 val_macro_f1=0.3943
+[2026-12-18T21:11:14+00:00] epoch 3: train_loss=0.5618 val_loss=0.7929 val_acc=0.7117 val_macro_f1=0.5657
+[2026-12-18T21:11:23+00:00] epoch 4: train_loss=0.3749 val_loss=0.8064 val_acc=0.7015 val_macro_f1=0.5562
+[2026-12-18T21:11:32+00:00] epoch 5: train_loss=0.2183 val_loss=0.9158 val_acc=0.7066 val_macro_f1=0.5716
+[2026-12-18T21:11:42+00:00] epoch 6: train_loss=0.1133 val_loss=0.9222 val_acc=0.7296 val_macro_f1=0.6110
+[2026-12-18T21:11:50+00:00] epoch 7: train_loss=0.0583 val_loss=1.0248 val_acc=0.7041 val_macro_f1=0.5882
+[2026-12-18T21:11:58+00:00] epoch 8: train_loss=0.0297 val_loss=1.0761 val_acc=0.7092 val_macro_f1=0.5910
+[2026-12-18T21:12:07+00:00] epoch 9: train_loss=0.0145 val_loss=1.1233 val_acc=0.7015 val_macro_f1=0.5847
+[2026-12-18T21:12:07+00:00] Early stopping: no val Macro-F1 improvement for 3 epochs
+[2026-12-18T21:12:07+00:00] done: best epoch 6 val_macro_f1=0.6110

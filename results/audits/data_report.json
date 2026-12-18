@@ -1,0 +1,546 @@
+{
+  "splits": {
+    "train": {
+      "rows": 2353,
+      "source": {
+        "kazsandra_kaspi": 1189,
+        "wildberries": 1109,
+        "kazsandra_flip": 55
+      },
+      "language": {
+        "kz": 1235,
+        "ru": 1109,
+        "mix": 9
+      },
+      "label": {
+        "quality_problem": 1048,
+        "positive": 866,
+        "wrong_item": 236,
+        "delivery_problem": 203
+      },
+      "language_x_label": {
+        "positive": {
+          "kz": 622,
+          "mix": 3,
+          "ru": 241,
+          "total": 866
+        },
+        "quality_problem": {
+          "kz": 535,
+          "mix": 3,
+          "ru": 510,
+          "total": 1048
+        },
+        "delivery_problem": {
+          "kz": 42,
+          "mix": 1,
+          "ru": 160,
+          "total": 203
+        },
+        "wrong_item": {
+          "kz": 36,
+          "mix": 2,
+          "ru": 198,
+          "total": 236
+        },
+        "total": {
+          "kz": 1235,
+          "mix": 9,
+          "ru": 1109,
+          "total": 2353
+        }
+      },
+      "source_x_label": {
+        "positive": {
+          "kazsandra_flip": 26,
+          "kazsandra_kaspi": 599,
+          "wildberries": 241,
+          "total": 866
+        },
+        "quality_problem": {
+          "kazsandra_flip": 28,
+          "kazsandra_kaspi": 510,
+          "wildberries": 510,
+          "total": 1048
+        },
+        "delivery_problem": {
+          "kazsandra_flip": 1,
+          "kazsandra_kaspi": 42,
+          "wildberries": 160,
+          "total": 203
+        },
+        "wrong_item": {
+          "kazsandra_flip": 0,
+          "kazsandra_kaspi": 38,
+          "wildberries": 198,
+          "total": 236
+        },
+        "total": {
+          "kazsandra_flip": 55,
+          "kazsandra_kaspi": 1189,
+          "wildberries": 1109,
+          "total": 2353
+        }
+      },
+      "source_x_language": {
+        "kz": {
+          "kazsandra_flip": 54,
+          "kazsandra_kaspi": 1181,
+          "wildberries": 0,
+          "total": 1235
+        },
+        "mix": {
+          "kazsandra_flip": 1,
+          "kazsandra_kaspi": 8,
+          "wildberries": 0,
+          "total": 9
+        },
+        "ru": {
+          "kazsandra_flip": 0,
+          "kazsandra_kaspi": 0,
+          "wildberries": 1109,
+          "total": 1109
+        },
+        "total": {
+          "kazsandra_flip": 55,
+          "kazsandra_kaspi": 1189,
+          "wildberries": 1109,
+          "total": 2353
+        }
+      }
+    },
+    "validation": {
+      "rows": 392,
+      "source": {
+        "kazsandra_kaspi": 205,
+        "wildberries": 177,
+        "kazsandra_flip": 10
+      },
+      "language": {
+        "kz": 212,
+        "ru": 177,
+        "mix": 3
+      },
+      "label": {
+        "quality_problem": 175,
+        "positive": 144,
+        "wrong_item": 39,
+        "delivery_problem": 34
+      },
+      "language_x_label": {
+        "positive": {
+          "kz": 102,
+          "mix": 1,
+          "ru": 41,
+          "total": 144
+        },
+        "quality_problem": {
+          "kz": 96,
+          "mix": 1,
+          "ru": 78,
+          "total": 175
+        },
+        "delivery_problem": {
+          "kz": 10,
+          "mix": 0,
+          "ru": 24,
+          "total": 34
+        },
+        "wrong_item": {
+          "kz": 4,
+          "mix": 1,
+          "ru": 34,
+          "total": 39
+        },
+        "total": {
+          "kz": 212,
+          "mix": 3,
+          "ru": 177,
+          "total": 392
+        }
+      },
+      "source_x_label": {
+        "positive": {
+          "kazsandra_flip": 2,
+          "kazsandra_kaspi": 101,
+          "wildberries": 41,
+          "total": 144
+        },
+        "quality_problem": {
+          "kazsandra_flip": 7,
+          "kazsandra_kaspi": 90,
+          "wildberries": 78,
+          "total": 175
+        },
+        "delivery_problem": {
+          "kazsandra_flip": 1,
+          "kazsandra_kaspi": 9,
+          "wildberries": 24,
+          "total": 34
+        },
+        "wrong_item": {
+          "kazsandra_flip": 0,
+          "kazsandra_kaspi": 5,
+          "wildberries": 34,
+          "total": 39
+        },
+        "total": {
+          "kazsandra_flip": 10,
+          "kazsandra_kaspi": 205,
+          "wildberries": 177,
+          "total": 392
+        }
+      },
+      "source_x_language": {
+        "kz": {
+          "kazsandra_flip": 10,
+          "kazsandra_kaspi": 202,
+          "wildberries": 0,
+          "total": 212
+        },
+        "mix": {
+          "kazsandra_flip": 0,
+          "kazsandra_kaspi": 3,
+          "wildberries": 0,
+          "total": 3
+        },
+        "ru": {
+          "kazsandra_flip": 0,
+          "kazsandra_kaspi": 0,
+          "wildberries": 177,
+          "total": 177
+        },
+        "total": {
+          "kazsandra_flip": 10,
+          "kazsandra_kaspi": 205,
+          "wildberries": 177,
+          "total": 392
+        }
+      }
+    },
+    "test": {
+      "rows": 148,
+      "source": {
+        "Kaspi.kz": 91,
+        "Sulpak.kz": 23,
+        "Technodom.kz": 22,
+        "Halyk Market": 12
+      },
+      "language": {
+        "kz": 63,
+        "ru": 60,
+        "mix": 25
+      },
+      "label": {
+        "positive": 49,
+        "quality_problem": 40,
+        "wrong_item": 35,
+        "delivery_problem": 24
+      },
+      "language_x_label": {
+        "positive": {
+          "kz": 24,
+          "mix": 6,
+          "ru": 19,
+          "total": 49
+        },
+        "quality_problem": {
+          "kz": 16,
+          "mix": 8,
+          "ru": 16,
+          "total": 40
+        },
+        "delivery_problem": {
+          "kz": 10,
+          "mix": 5,
+          "ru": 9,
+          "total": 24
+        },
+        "wrong_item": {
+          "kz": 13,
+          "mix": 6,
+          "ru": 16,
+          "total": 35
+        },
+        "total": {
+          "kz": 63,
+          "mix": 25,
+          "ru": 60,
+          "total": 148
+        }
+      },
+      "source_x_label": {
+        "positive": {
+          "Halyk Market": 5,
+          "Kaspi.kz": 13,
+          "Sulpak.kz": 11,
+          "Technodom.kz": 20,
+          "total": 49
+        },
+        "quality_problem": {
+          "Halyk Market": 3,
+          "Kaspi.kz": 26,
+          "Sulpak.kz": 9,
+          "Technodom.kz": 2,
+          "total": 40
+        },
+        "delivery_problem": {
+          "Halyk Market": 1,
+          "Kaspi.kz": 21,
+          "Sulpak.kz": 2,
+          "Technodom.kz": 0,
+          "total": 24
+        },
+        "wrong_item": {
+          "Halyk Market": 3,
+          "Kaspi.kz": 31,
+          "Sulpak.kz": 1,
+          "Technodom.kz": 0,
+          "total": 35
+        },
+        "total": {
+          "Halyk Market": 12,
+          "Kaspi.kz": 91,
+          "Sulpak.kz": 23,
+          "Technodom.kz": 22,
+          "total": 148
+        }
+      },
+      "source_x_language": {
+        "kz": {
+          "Halyk Market": 4,
+          "Kaspi.kz": 45,
+          "Sulpak.kz": 6,
+          "Technodom.kz": 8,
+          "total": 63
+        },
+        "mix": {
+          "Halyk Market": 0,
+          "Kaspi.kz": 19,
+          "Sulpak.kz": 5,
+          "Technodom.kz": 1,
+          "total": 25
+        },
+        "ru": {
+          "Halyk Market": 8,
+          "Kaspi.kz": 27,
+          "Sulpak.kz": 12,
+          "Technodom.kz": 13,
+          "total": 60
+        },
+        "total": {
+          "Halyk Market": 12,
+          "Kaspi.kz": 91,
+          "Sulpak.kz": 23,
+          "Technodom.kz": 22,
+          "total": 148
+        }
+      },
+      "platform_group_x_label": {
+        "positive": {
+          "kaspi": 13,
+          "non_kaspi": 36,
+          "total": 49
+        },
+        "quality_problem": {
+          "kaspi": 26,
+          "non_kaspi": 14,
+          "total": 40
+        },
+        "delivery_problem": {
+          "kaspi": 21,
+          "non_kaspi": 3,
+          "total": 24
+        },
+        "wrong_item": {
+          "kaspi": 31,
+          "non_kaspi": 4,
+          "total": 35
+        },
+        "total": {
+          "kaspi": 91,
+          "non_kaspi": 57,
+          "total": 148
+        }
+      }
+    }
+  },
+  "length_words": {
+    "train": {
+      "all": {
+        "n": 2353,
+        "mean": 25.6,
+        "median": 21.0,
+        "p10": 6.0,
+        "p90": 51.0,
+        "share_lt5": 0.051,
+        "max": 266
+      },
+      "kz": {
+        "n": 1235,
+        "mean": 12.3,
+        "median": 10.0,
+        "p10": 5.0,
+        "p90": 23.0,
+        "share_lt5": 0.098,
+        "max": 84
+      },
+      "mix": {
+        "n": 9,
+        "mean": 13.6,
+        "median": 11.0,
+        "p10": 5.0,
+        "p90": 27.8,
+        "share_lt5": 0.0,
+        "max": 31
+      },
+      "ru": {
+        "n": 1109,
+        "mean": 40.4,
+        "median": 32.0,
+        "p10": 21.0,
+        "p90": 69.2,
+        "share_lt5": 0.0,
+        "max": 266
+      }
+    },
+    "validation": {
+      "all": {
+        "n": 392,
+        "mean": 24.9,
+        "median": 21.0,
+        "p10": 6.0,
+        "p90": 49.0,
+        "share_lt5": 0.041,
+        "max": 165
+      },
+      "kz": {
+        "n": 212,
+        "mean": 12.7,
+        "median": 10.0,
+        "p10": 5.0,
+        "p90": 24.0,
+        "share_lt5": 0.075,
+        "max": 45
+      },
+      "mix": {
+        "n": 3,
+        "mean": 11.0,
+        "median": 11.0,
+        "p10": 10.2,
+        "p90": 11.8,
+        "share_lt5": 0.0,
+        "max": 12
+      },
+      "ru": {
+        "n": 177,
+        "mean": 39.8,
+        "median": 33.0,
+        "p10": 22.0,
+        "p90": 65.0,
+        "share_lt5": 0.0,
+        "max": 165
+      }
+    },
+    "test": {
+      "all": {
+        "n": 148,
+        "mean": 13.5,
+        "median": 11.0,
+        "p10": 3.7,
+        "p90": 25.0,
+        "share_lt5": 0.162,
+        "max": 79
+      },
+      "kz": {
+        "n": 63,
+        "mean": 10.2,
+        "median": 7.0,
+        "p10": 3.0,
+        "p90": 21.6,
+        "share_lt5": 0.286,
+        "max": 57
+      },
+      "mix": {
+        "n": 25,
+        "mean": 14.1,
+        "median": 12.0,
+        "p10": 5.4,
+        "p90": 23.8,
+        "share_lt5": 0.04,
+        "max": 35
+      },
+      "ru": {
+        "n": 60,
+        "mean": 16.7,
+        "median": 15.0,
+        "p10": 5.0,
+        "p90": 30.1,
+        "share_lt5": 0.083,
+        "max": 79
+      }
+    }
+  },
+  "kazsandra_market": {
+    "rows": 30289,
+    "counts": {
+      "kaspi": 28347,
+      "flip": 1942
+    },
+    "kaspi_share": 0.9359
+  },
+  "status": {
+    "by_source": {
+      "ai_labeled": {
+        "kazsandra_flip": 65,
+        "kazsandra_kaspi": 1398,
+        "wildberries": 1286,
+        "total": 2749
+      },
+      "ambiguous": {
+        "kazsandra_flip": 13,
+        "kazsandra_kaspi": 53,
+        "wildberries": 37,
+        "total": 103
+      },
+      "rejected": {
+        "kazsandra_flip": 1,
+        "kazsandra_kaspi": 10,
+        "wildberries": 27,
+        "total": 38
+      },
+      "total": {
+        "kazsandra_flip": 79,
+        "kazsandra_kaspi": 1461,
+        "wildberries": 1350,
+        "total": 2890
+      }
+    },
+    "by_language": {
+      "ai_labeled": {
+        "kz": 1451,
+        "mix": 12,
+        "ru": 1286,
+        "total": 2749
+      },
+      "ambiguous": {
+        "kz": 65,
+        "mix": 1,
+        "ru": 37,
+        "total": 103
+      },
+      "rejected": {
+        "kz": 11,
+        "mix": 0,
+        "ru": 27,
+        "total": 38
+      },
+      "total": {
+        "kz": 1527,
+        "mix": 13,
+        "ru": 1350,
+        "total": 2890
+      }
+    }
+  }
+}

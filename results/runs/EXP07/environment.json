@@ -1,0 +1,19 @@
+{
+  "python": "3.13.3 (v3.13.3:6280bb54784, Apr  8 2025, 10:47:54) [Clang 15.0.0 (clang-1500.3.9.4)]",
+  "platform": "macOS-26.3.1-arm64-arm-64bit-Mach-O",
+  "torch": "2.11.0",
+  "transformers": "5.27.1",
+  "numpy": "2.1.3",
+  "sklearn": "1.10.0",
+  "device": "mps",
+  "gpu": null,
+  "machine": "arm64",
+  "processor": "arm",
+  "seed": 42,
+  "git_commit": "46692ad2576835c036d6c60fa4980aa1655135f4",
+  "test_sha256": "7d393ab0ed4d9818f4fb227506e8b9d4a7694f5bc31fe45a33cd913da5976397",
+  "model_revision": "45c032ab32cc946ad88a166f7cb282f58c753c2e",
+  "command": "/Users/adilkhankaldybekov/Downloads/DeepLearningKBTUAutumn/.venv/bin/python scripts/run_experiment.py --exp EXP07",
+  "started": "2026-12-18T21:37:20+00:00",
+  "finished": "2026-12-18T21:41:33+00:00"
+}

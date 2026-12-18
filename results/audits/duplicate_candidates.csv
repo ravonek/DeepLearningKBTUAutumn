@@ -1,0 +1,14 @@
+check,match,severity,a_id,b_id,score,n_matches,a_words,a_text,b_text
+test_vs_pool,exact,WARN,CAND_113,ksd_kas004619kas,100,2,2,"Жақсы, керемет.","Жақсы, керемет."
+test_vs_pool,exact,WARN,CAND_144,ksd_fli000256fli,100,2,2,Өте жақсы!,Өте жақсы!
+test_vs_kazsandra_all_domains,near,WARN,CAND_018,ksd_pla018427pla,91,1,4,Зор екені маған ұнады.,Зор екен маған ұнады ☺🤗
+test_vs_kazsandra_all_domains,exact,WARN,CAND_113,ksd_kas004619kas,100,28,2,"Жақсы, керемет.","Жақсы, керемет."
+test_vs_kazsandra_all_domains,normalized,WARN,CAND_113,ksd_gis003236gis,100,28,2,"Жақсы, керемет.",Жақсы керемет
+test_vs_kazsandra_all_domains,near,WARN,CAND_113,ksd_pla128574pla,100,28,2,"Жақсы, керемет.",жақсы   керемет
+test_vs_kazsandra_all_domains,near,WARN,CAND_113,ksd_pla033697pla,100,28,2,"Жақсы, керемет.",Жақсы керемет
+test_vs_kazsandra_all_domains,near,WARN,CAND_113,ksd_pla033453pla,100,28,2,"Жақсы, керемет.",Жақсы керемет
+test_vs_kazsandra_all_domains,exact,WARN,CAND_144,ksd_fli000256fli,100,55,2,Өте жақсы!,Өте жақсы!
+test_vs_kazsandra_all_domains,normalized,WARN,CAND_144,ksd_gis002304gis,100,55,2,Өте жақсы!,Өте жақсы.
+test_vs_kazsandra_all_domains,near,WARN,CAND_144,ksd_pla029115pla,100,55,2,Өте жақсы!,Өте  жақсы
+test_vs_kazsandra_all_domains,near,WARN,CAND_144,ksd_pla002484pla,100,55,2,Өте жақсы!,Өте жақсы.
+test_vs_kazsandra_all_domains,near,WARN,CAND_144,ksd_pla002446pla,100,55,2,Өте жақсы!,Өте жақсы

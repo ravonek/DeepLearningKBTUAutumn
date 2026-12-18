@@ -1,0 +1,417 @@
+{
+  "generated_at": "2026-12-18T21:09:28.521548+00:00",
+  "test_file": "data/test/test.csv",
+  "test_sha256": "7d393ab0ed4d9818f4fb227506e8b9d4a7694f5bc31fe45a33cd913da5976397",
+  "near_dup_threshold": 90,
+  "checks": [
+    {
+      "name": "train_utf8",
+      "status": "PASS",
+      "detail": "data/processed/train.csv"
+    },
+    {
+      "name": "train_missing_columns",
+      "status": "PASS",
+      "detail": []
+    },
+    {
+      "name": "train_empty_text",
+      "status": "PASS",
+      "detail": []
+    },
+    {
+      "name": "train_duplicate_ids",
+      "status": "PASS",
+      "detail": []
+    },
+    {
+      "name": "train_bad_language",
+      "status": "PASS",
+      "detail": []
+    },
+    {
+      "name": "train_bad_label",
+      "status": "PASS",
+      "detail": []
+    },
+    {
+      "name": "train_label_id_mismatch",
+      "status": "PASS",
+      "detail": []
+    },
+    {
+      "name": "validation_utf8",
+      "status": "PASS",
+      "detail": "data/processed/validation.csv"
+    },
+    {
+      "name": "validation_missing_columns",
+      "status": "PASS",
+      "detail": []
+    },
+    {
+      "name": "validation_empty_text",
+      "status": "PASS",
+      "detail": []
+    },
+    {
+      "name": "validation_duplicate_ids",
+      "status": "PASS",
+      "detail": []
+    },
+    {
+      "name": "validation_bad_language",
+      "status": "PASS",
+      "detail": []
+    },
+    {
+      "name": "validation_bad_label",
+      "status": "PASS",
+      "detail": []
+    },
+    {
+      "name": "validation_label_id_mismatch",
+      "status": "PASS",
+      "detail": []
+    },
+    {
+      "name": "train_normalized_duplicates",
+      "status": "PASS",
+      "detail": "0 groups"
+    },
+    {
+      "name": "train_near_duplicates",
+      "status": "PASS",
+      "detail": "0 pairs with ratio >= 90"
+    },
+    {
+      "name": "validation_normalized_duplicates",
+      "status": "PASS",
+      "detail": "0 groups"
+    },
+    {
+      "name": "validation_near_duplicates",
+      "status": "PASS",
+      "detail": "0 pairs with ratio >= 90"
+    },
+    {
+      "name": "train_val_group_overlap",
+      "status": "PASS",
+      "detail": "0 shared group_id"
+    },
+    {
+      "name": "train_val_author_overlap",
+      "status": "UNVERIFIED",
+      "detail": "author_id known for only 0% of train rows (sources publish no author ids)"
+    },
+    {
+      "name": "train_val_text_overlap",
+      "status": "PASS",
+      "detail": "0 near/exact pairs across train and validation"
+    },
+    {
+      "name": "train_val_personal_data",
+      "status": "PASS",
+      "detail": "0 pattern hits (phones, emails, order numbers, URLs)"
+    },
+    {
+      "name": "validation_has_all_classes",
+      "status": "PASS",
+      "detail": []
+    },
+    {
+      "name": "test_utf8",
+      "status": "PASS",
+      "detail": "/Users/adilkhankaldybekov/Downloads/DeepLearningKBTUAutumn/data/test/test.csv"
+    },
+    {
+      "name": "test_missing_columns",
+      "status": "PASS",
+      "detail": []
+    },
+    {
+      "name": "test_empty_text",
+      "status": "PASS",
+      "detail": []
+    },
+    {
+      "name": "test_duplicate_ids",
+      "status": "PASS",
+      "detail": []
+    },
+    {
+      "name": "test_bad_language",
+      "status": "PASS",
+      "detail": []
+    },
+    {
+      "name": "test_bad_label",
+      "status": "PASS",
+      "detail": []
+    },
+    {
+      "name": "test_label_id_mismatch",
+      "status": "PASS",
+      "detail": []
+    },
+    {
+      "name": "test_size",
+      "status": "PASS",
+      "detail": "148 rows (need >= 100)"
+    },
+    {
+      "name": "test_languages",
+      "status": "PASS",
+      "detail": [
+        "kz",
+        "mix",
+        "ru"
+      ]
+    },
+    {
+      "name": "test_normalized_duplicates",
+      "status": "PASS",
+      "detail": "0 groups"
+    },
+    {
+      "name": "test_near_duplicates",
+      "status": "PASS",
+      "detail": "0 pairs with ratio >= 90"
+    },
+    {
+      "name": "test_vs_train",
+      "status": "PASS",
+      "detail": "test rows matched: 0 (FAIL 0, WARN 0 with < 5 words); pairs exact 0, normalized 0, near 0"
+    },
+    {
+      "name": "test_vs_validation",
+      "status": "PASS",
+      "detail": "test rows matched: 0 (FAIL 0, WARN 0 with < 5 words); pairs exact 0, normalized 0, near 0"
+    },
+    {
+      "name": "test_vs_pool",
+      "status": "WARN",
+      "detail": "test rows matched: 2 (FAIL 0, WARN 2 with < 5 words); pairs exact 2, normalized 2, near 2"
+    },
+    {
+      "name": "test_vs_kazsandra_all_domains",
+      "status": "WARN",
+      "detail": "test rows matched: 3 (FAIL 0, WARN 3 with < 5 words); pairs exact 2, normalized 2, near 80"
+    },
+    {
+      "name": "test_vs_wildberries_raw",
+      "status": "PASS",
+      "detail": "test rows matched: 0 (FAIL 0, WARN 0 with < 5 words); pairs exact 0, normalized 0, near 0"
+    },
+    {
+      "name": "test_personal_data",
+      "status": "PASS",
+      "detail": "no phones, emails, order numbers or URLs with parameters"
+    },
+    {
+      "name": "test_possible_names_addresses",
+      "status": "WARN",
+      "detail": [
+        [
+          "CAND_016",
+          "possible_name"
+        ],
+        [
+          "CAND_037",
+          "possible_name"
+        ],
+        [
+          "CAND_042",
+          "possible_name"
+        ],
+        [
+          "CAND_096",
+          "possible_name"
+        ],
+        [
+          "CAND_096",
+          "possible_name"
+        ],
+        [
+          "CAND_102",
+          "possible_name"
+        ],
+        [
+          "CAND_116",
+          "possible_name"
+        ],
+        [
+          "CAND_116",
+          "possible_name"
+        ],
+        [
+          "CAND_118",
+          "possible_name"
+        ],
+        [
+          "CAND_118",
+          "possible_name"
+        ],
+        [
+          "CAND_118",
+          "possible_name"
+        ],
+        [
+          "CAND_120",
+          "possible_name"
+        ],
+        [
+          "CAND_120",
+          "possible_name"
+        ],
+        [
+          "CAND_121",
+          "possible_name"
+        ],
+        [
+          "CAND_122",
+          "possible_name"
+        ],
+        [
+          "CAND_123",
+          "possible_name"
+        ],
+        [
+          "CAND_123",
+          "possible_name"
+        ],
+        [
+          "CAND_124",
+          "possible_name"
+        ],
+        [
+          "CAND_125",
+          "possible_name"
+        ],
+        [
+          "CAND_125",
+          "possible_name"
+        ],
+        [
+          "CAND_127",
+          "possible_name"
+        ],
+        [
+          "CAND_127",
+          "possible_name"
+        ],
+        [
+          "CAND_129",
+          "possible_name"
+        ],
+        [
+          "CAND_129",
+          "possible_name"
+        ],
+        [
+          "CAND_133",
+          "possible_name"
+        ],
+        [
+          "CAND_133",
+          "possible_name"
+        ],
+        [
+          "CAND_133",
+          "possible_name"
+        ],
+        [
+          "CAND_134",
+          "possible_name"
+        ],
+        [
+          "CAND_134",
+          "possible_name"
+        ],
+        [
+          "CAND_138",
+          "possible_name"
+        ],
+        [
+          "CAND_142",
+          "possible_name"
+        ],
+        [
+          "CAND_142",
+          "possible_name"
+        ]
+      ]
+    },
+    {
+      "name": "test_language_groups_n>=20",
+      "status": "PASS",
+      "detail": {
+        "kz": 63,
+        "mix": 25,
+        "ru": 60
+      }
+    }
+  ],
+  "distributions": {
+    "train": {
+      "kz": {
+        "delivery_problem": 42,
+        "positive": 622,
+        "quality_problem": 535,
+        "wrong_item": 36
+      },
+      "mix": {
+        "delivery_problem": 1,
+        "positive": 3,
+        "quality_problem": 3,
+        "wrong_item": 2
+      },
+      "ru": {
+        "delivery_problem": 160,
+        "positive": 241,
+        "quality_problem": 510,
+        "wrong_item": 198
+      }
+    },
+    "validation": {
+      "kz": {
+        "delivery_problem": 10,
+        "positive": 102,
+        "quality_problem": 96,
+        "wrong_item": 4
+      },
+      "mix": {
+        "delivery_problem": 0,
+        "positive": 1,
+        "quality_problem": 1,
+        "wrong_item": 1
+      },
+      "ru": {
+        "delivery_problem": 24,
+        "positive": 41,
+        "quality_problem": 78,
+        "wrong_item": 34
+      }
+    },
+    "test": {
+      "kz": {
+        "delivery_problem": 10,
+        "positive": 24,
+        "quality_problem": 16,
+        "wrong_item": 13
+      },
+      "mix": {
+        "delivery_problem": 5,
+        "positive": 6,
+        "quality_problem": 8,
+        "wrong_item": 6
+      },
+      "ru": {
+        "delivery_problem": 9,
+        "positive": 19,
+        "quality_problem": 16,
+        "wrong_item": 16
+      }
+    }
+  }
+}

@@ -4,7 +4,7 @@
 
 | Source | Content used | Size used | License | Pinned revision |
 |---|---|---|---|---|
-| [Hplss/wb-review-dataset](https://huggingface.co/datasets/Hplss/wb-review-dataset) | Russian Wildberries product reviews (`text` + `pros` + `cons`), `product_id` for grouping | 27,248 rows in the pool, 1,281 in train+validation | CC BY-NC-SA 4.0 | `c207a9df3e78b0fbf22ece02dcafdd84481165b1` |
+| [Hplss/wb-review-dataset](https://huggingface.co/datasets/Hplss/wb-review-dataset) | Russian Wildberries product reviews (`text` + `pros` + `cons`), `product_id` for grouping | 27,248 rows in the pool, 1,286 in train+validation | CC BY-NC-SA 4.0 | `c207a9df3e78b0fbf22ece02dcafdd84481165b1` |
 | [issai/kazsandra](https://huggingface.co/datasets/issai/kazsandra) ([paper](https://arxiv.org/abs/2403.19335)) | `market` domain only: Kaspi.kz and Flip.kz product reviews, mostly Kazakh | 27,213 Kaspi + 1,825 Flip rows in the pool (after removing empty and duplicate texts); 1,459 in train+validation | CC BY 4.0 (gated: access terms must be accepted on Hugging Face) | `a39e47875861b4f3bdf697b5fb768a1fdd95869a` |
 
 Pool counts: `results/audits/pool_summary.json`; counts per split: `results/audits/data_summary.json`.
@@ -63,7 +63,7 @@ would remain, which is too few for a Kazakh classifier.
 
 - Wildberries data is NonCommercial-ShareAlike: this project is non-commercial coursework,
   and any redistributed derivative (we redistribute only ids + labels in
-  `data/processed/ai_labels.csv`) is under CC BY-NC-SA 4.0.
+  `data/processed/labels.csv`) is under CC BY-NC-SA 4.0.
 - KazSAnDRA: CC BY 4.0. Cite: Yeshpanov & Varol, "KazSAnDRA: Kazakh Sentiment Analysis
   Dataset of Reviews and Attitudes", LREC-COLING 2024.
 

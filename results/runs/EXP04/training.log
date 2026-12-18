@@ -1,0 +1,7 @@
+[2026-12-18T21:15:02+00:00] EXP04 transformer seed=42 max_len=128 device=mps params=135327748 trainable=135327748 n_train=2353 n_val=392
+[2026-12-18T21:16:13+00:00] epoch 1: train_loss=1.1010 val_loss=0.8325 val_acc=0.6607 val_macro_f1=0.3929
+[2026-12-18T21:17:53+00:00] epoch 2: train_loss=0.7347 val_loss=0.6602 val_acc=0.7500 val_macro_f1=0.5521
+[2026-12-18T21:19:15+00:00] epoch 3: train_loss=0.5248 val_loss=0.6114 val_acc=0.7908 val_macro_f1=0.6922
+[2026-12-18T21:20:40+00:00] epoch 4: train_loss=0.3829 val_loss=0.5875 val_acc=0.7985 val_macro_f1=0.7088
+[2026-12-18T21:22:06+00:00] epoch 5: train_loss=0.2867 val_loss=0.6017 val_acc=0.8061 val_macro_f1=0.7221
+[2026-12-18T21:22:09+00:00] done: best epoch 5 val_macro_f1=0.7221

@@ -10,9 +10,7 @@ This project was built with the help of an Chat-Based AI(Claude, by Anthropic) W
   only (ratings hidden). These rows carry `verification_status = ai_labeled`
 
 
-- Wrote `scripts/normalize_test.py`, which only converts the format of the owner's test file
-  (separator, encoding, line ends, date format, label/language spelling). It never changes a
-  review text or a label decision.
+- I used Claude in chat mode to help write the review-selection logic in scripts/prepare_data.py and the CSV normalization script in scripts/normalize_test.py
 
 ## What the AI assistant did NOT do
 
