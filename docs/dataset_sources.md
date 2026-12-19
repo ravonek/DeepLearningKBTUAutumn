@@ -14,8 +14,11 @@ Pool counts: `results/audits/pool_summary.json`; counts per split: `results/audi
 - **Wildberries keeps only reviews of 20–300 words** (filter documented on its dataset
   card). The training data therefore contains **no short Russian reviews**, while the Kazakh
   reviews are short (median 10 words vs 32 for Russian in train: `train_median_words` in `results/audits/data_summary.json`, figure `results/figures/fig02_lengths`).
-  Review length is confounded with language. Short Russian reviews in the test set are
-  out of distribution for both models.
+  Review length is confounded with language. In the fixed test set, **41 of 60** Russian
+  reviews are shorter than 20 words, compared with **0 of 1,109** Russian training reviews.
+  Short Russian reviews in the test set are out of distribution for both models, and this
+  length shift may have contributed to the validation-to-test drop (its contribution was not
+  measured separately).
 - Phone numbers and e-mails are redacted by the Wildberries dataset authors. Our PII scan
   found no phone / e-mail / order-number patterns in train or validation
   (`results/audits/audit.md`). Some reviews contain first names (e.g. thanking a courier);
@@ -82,8 +85,8 @@ would remain, which is too few for a Kazakh classifier.
 I opened the product pages and manually copied and labeled all 148 test reviews (no automated
 scraping was used; see `docs/ai_use_statement.md`). The reviews are in Kazakh, Russian, and
 mixed language, follow the schema in `data/templates/test_template.csv`, were frozen with
-`scripts/freeze_test.py` (SHA-256 in `data/test/test_manifest.json`), and were pushed before
-any training run.
+`scripts/freeze_test.py` (SHA-256 in `data/test/test_manifest.json`), and were published before
+training for the Autumn series.
 
 ### Owner review of short-text audit warnings (`duplicate_candidates.csv`)
 
