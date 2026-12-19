@@ -2,8 +2,6 @@
 
 Written **before** any labeling. Applies to the training/validation pool (labeled by the AI
 assistant, `verification_status=ai_labeled`) and to the owner's test set (labeled by hand by the owner).
-**The owner finalizes these rules before labeling the test set.** Points the owner must
-confirm are marked **[OWNER DECISION]**.
 
 **Owner decisions of 2026-12-18 (rules A–C).** These replace the earlier rules for damage on
 receipt, minor remarks and out-of-scope reviews. Every training/validation row these rules
@@ -65,7 +63,7 @@ Two extra statuses for rows that are not used for training:
 | Arrived broken, no cause given (rule A) | Physically broken, leaked, dented, scratched or crushed when received: `delivery_problem`. If the reviewer blames product quality (calls it a defect or "брак", says it was not transport, or the factory seal was intact): `quality_problem`. If it does not work but has no physical damage (electronic defect): `quality_problem`. |
 | Defective but the correct item | `quality_problem`. |
 | Different variant | Another color, size label or model than ordered: `wrong_item`. |
-| Same variant, different from photo/description | `quality_problem` (shade differs from the photo, runs small, smaller than it looked). **[OWNER DECISION]** This is the hardest boundary. |
+| Same variant, different from photo/description | `quality_problem` (shade differs from the photo, runs small, smaller than it looked). This is the hardest boundary. |
 | Missing parts in the set | `wrong_item`. If the package was opened in transit and items are missing: `delivery_problem`. |
 | Fast delivery praised | It is still praise: `positive` if there is no complaint ("тез жеткізді" / "быстро доставили"). |
 | Sarcasm | Label by the intended meaning. |

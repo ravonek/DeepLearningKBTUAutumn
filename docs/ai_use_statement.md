@@ -15,7 +15,7 @@ This project was built with the help of an Chat-Based AI(Claude, by Anthropic) W
 ## What the AI assistant did NOT do
 
 - Claude and ChatGPT did **not** collect, write, translate or edit the test set (`data/test/`), and it
-  did not decide any test label (label corrections proposed by the chat assistant are described below).
+  did not decide any test label.
 - It did **not** generate any review text for training, validation or test. Synthetic
   sentences exist only in `tests/fixtures/` for unit tests.
 
@@ -39,6 +39,4 @@ results are recorded in `results/`.
 
 ## How the AI labels are checked
 
-- **Human check:** the owner blind-labeled a stratified sample of 150 AI-labeled train/validation rows in `scripts/label_tool.py` (AI label hidden). Agreement 96.0 % (144/150), Cohen's κ = 0.94 (`results/audits/label_agreement.json`, labels in `results/audits/label_audit_owner.csv`).
-Also there were also a manual check of the whole dataset
-- All 2,590 labels were checked one by one
+I checked the AI-generated training and validation labels by independently labeling a stratified sample of 150 reviews with the AI labels hidden. My labels matched 144 out of 150 (96.0%; Cohen’s κ = 0.94). The audit is recorded in results/audits/label_agreement.json.

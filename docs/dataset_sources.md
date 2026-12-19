@@ -79,7 +79,26 @@ would remain, which is too few for a Kazakh classifier.
 
 ## Test set
 
-Collected and labeled by hand by the project owner: 148 real reviews (`docs/ai_use_statement.md`). Real
-reviews in Kazakh and Russian, schema in `data/templates/test_template.csv`, frozen with
-`scripts/freeze_test.py` (SHA-256 in `data/test/test_manifest.json`) and pushed before any
-training run.
+I opened the product pages and manually copied and labeled all 148 test reviews (no automated
+scraping was used; see `docs/ai_use_statement.md`). The reviews are in Kazakh, Russian, and
+mixed language, follow the schema in `data/templates/test_template.csv`, were frozen with
+`scripts/freeze_test.py` (SHA-256 in `data/test/test_manifest.json`), and were pushed before
+any training run.
+
+### Owner review of short-text audit warnings (`duplicate_candidates.csv`)
+
+`results/audits/audit.md` reports `0` matches between `data/test/test.csv` and `train` or
+`validation`, and three short-text `WARN` matches (< 5 words) against the unlabeled pool or
+raw KazSAnDRA (`results/audits/duplicate_candidates.csv`). All three were reviewed and kept
+as independent real reviews:
+
+- `CAND_113` (`"Жақсы, керемет."`, 2 words, Sulpak.kz, 2026-11-17): generic two-word praise;
+  matches unlabeled pool / KazSAnDRA entries (28 short texts across KazSAnDRA), not in train or validation.
+- `CAND_144` (`"Өте жақсы!"`, 2 words, Halyk Market, 2026-12-17): generic two-word praise;
+  matches unlabeled pool / KazSAnDRA entries (55 short texts across KazSAnDRA), not in train or validation.
+- `CAND_018` (`"Зор екені маған ұнады."`, 4 words, Kaspi.kz, 2026-12-16): generic short praise;
+  near-match (ratio 91) only with a single KazSAnDRA `appstore` review (`ksd_pla018427pla`,
+  outside the `market` domain and outside the labeling pool).
+
+All three reviews were posted in November–December 2026 (after KazSAnDRA's 2024 release),
+and `CAND_113` and `CAND_144` come from non-KazSAnDRA platforms (Sulpak.kz and Halyk Market).
